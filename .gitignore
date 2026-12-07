@@ -1,0 +1,24 @@
+# OS / editor noise
+.DS_Store
+Thumbs.db
+*.swp
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+venv/
+server/data/
+server/.env
+.env
+
+# Node / frontend build output
+web/node_modules/
+web/dist/
+web/.vite/
+*.local
+
+# Logs
+*.log
